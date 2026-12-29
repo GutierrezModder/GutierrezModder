@@ -63,9 +63,9 @@ I'm actively seeking new opportunities! Let's build something awesome together.
 
 <div align="center">
 
-![GZModder's GitHub stats](https://github-readme-stats.vercel.app/api?username=GZModder&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=c4b5fd&text_color=e2e8f0)
+![GutierrezModder's GitHub stats](https://github-readme-stats.vercel.app/api?username=GutierrezModder&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=c4b5fd&text_color=e2e8f0)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=GZModder&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&text_color=e2e8f0)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=GutierrezModder&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&text_color=e2e8f0)
 
 </div>
 
@@ -77,7 +77,7 @@ I'm actively seeking new opportunities! Let's build something awesome together.
 
 [![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/gzmodder)
 [![Email](https://img.shields.io/badge/Email-gzmodder%40proton.mail-8B5CF6?style=for-the-badge&logo=protonmail&logoColor=white)](mailto:gzmodder@proton.mail)
-[![GitHub](https://img.shields.io/badge/GitHub-GZModder-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GZModder)
+[![GitHub](https://img.shields.io/badge/GitHub-GutierrezModder-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GutierrezModder)
 
 </div>
 
@@ -92,6 +92,6 @@ I'm actively seeking new opportunities! Let's build something awesome together.
 
 <br>
 
-![Visitor Count](https://komarev.com/ghpvc/?username=GZModder&style=for-the-badge&color=a78bfa)
+![Visitor Count](https://komarev.com/ghpvc/?username=GutierrezModder&style=for-the-badge&color=a78bfa)
 
 </div>
