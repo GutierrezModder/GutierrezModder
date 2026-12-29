@@ -63,9 +63,9 @@ I'm actively seeking new opportunities! Let's build something awesome together.
 
 <div align="center">
 
-![GutierrezModder's GitHub stats](https://github-readme-stats.vercel.app/api?username=GutierrezModder&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=c4b5fd&text_color=e2e8f0)
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=GutierrezModder&show_icons=true&hide_border=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=GutierrezModder&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&text_color=e2e8f0)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=GutierrezModder&layout=compact&hide_border=true)
 
 </div>
 
