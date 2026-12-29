@@ -59,13 +59,11 @@ I'm actively seeking new opportunities! Let's build something awesome together.
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub Streak
 
 <div align="center">
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=GutierrezModder&show_icons=true&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=GutierrezModder&layout=compact&hide_border=true)
+![GitHub Streak](https://streak-stats.demolab.com/?user=GutierrezModder&theme=tokyonight&hide_border=true)
 
 </div>
 
